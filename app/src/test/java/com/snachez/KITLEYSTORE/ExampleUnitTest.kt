@@ -1,4 +1,4 @@
-package com.snachez.primeraclasesilla
+package com.snachez.KITLEYSTORE
 
 import org.junit.Test
 

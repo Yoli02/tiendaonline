@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.snachez.primeraclasesilla"
+    namespace = "com.snachez.kitleystore"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.snachez.primeraclasesilla"
+        applicationId = "com.snachez.kitleystore"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

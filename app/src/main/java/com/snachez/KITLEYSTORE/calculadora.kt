@@ -1,4 +1,4 @@
-package com.snachez.primeraclasesilla
+package com.snachez.KITLEYSTORE
 
 import android.os.Bundle
 import android.widget.Button

@@ -1,4 +1,4 @@
-package com.snachez.primeraclasesilla
+package com.snachez.KITLEYSTORE
 import android.content.ContentValues
 import android.content.Context
 import android.database.sqlite.SQLiteDatabase

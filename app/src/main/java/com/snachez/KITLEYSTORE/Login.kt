@@ -1,4 +1,4 @@
-package com.snachez.primeraclasesilla
+package com.snachez.KITLEYSTORE
 
 import android.content.Intent
 import android.database.Cursor

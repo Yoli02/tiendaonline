@@ -1,7 +1,5 @@
-package com.snachez.primeraclasesilla
-import android.content.Intent
+package com.snachez.KITLEYSTORE
 import android.os.Bundle
-import android.widget.Button
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
